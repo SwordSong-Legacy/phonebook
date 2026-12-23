@@ -10,7 +10,6 @@ node_modules/
 *.log
 
 # Build and test output
-dist/
 coverage/
 
 # Operating system files
